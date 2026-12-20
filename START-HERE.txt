@@ -1,0 +1,19 @@
+PHOENIX — Find & Verify Your Family's Lost Military History
+
+In 1973, a fire at the National Personnel Records Center destroyed 16 to 18 million U.S. Army and Air Force personnel files. PHOENIX helps veterans, military families, and archivists reconnect with lost World War II service stories across surviving U.S. National Archives records (143,374 POW/internee records and 9,199,223 name-indexed WWII Army enlistment records).
+
+How to use PHOENIX on your computer:
+1. Keep the `index` folder in the same directory as `index.html`.
+2. Open `index.html` (or `PHOENIX.html`) in a modern desktop browser (Chrome, Edge, or Safari) and wait a few seconds for the local National Archives index to finish loading. Every search stays privately on your device.
+3. Enter your relative's last name — plus first name, middle initial, or home state if you know them — and click "Search family records".
+4. Select any matching row to inspect original National Archives details, click "Verify with original service numbers" to cross-check linked collections, and save your family record notes (.txt).
+5. Have a family letter or WWII POW note without a service number? Expand "Have a family letter or POW note? Find matching enlistment records" to rank likely Army enlistment matches across the full national index.
+6. Visit "Accuracy" to inspect nationwide held-out benchmark results across 31 test jurisdictions and click "Refit & score" to reproduce the models locally.
+
+Reproducible family examples:
+- William L. Hawley (New Mexico): POW record spelled "HAWtEY" linked to Army enlistment "HAWLEY".
+- Richard H. Adams (Texas): Compare the suggested Army enlistment against another Texas soldier with the same name whose service number differs.
+- George L. Anderson (California): Nationwide lookup across millions of records.
+
+Privacy & honesty note:
+PHOENIX covers public U.S. National Archives WWII Army enlistment (NAID 1263923) and POW/internee (NAID 1263907) electronic records. Never enter a Social Security number or VA claim number. Every suggested link is a research lead for human verification and does not certify official service or prove 1973 fire loss.
